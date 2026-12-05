@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/neelrocketbots/notch-dino/releases/latest"><img src="https://img.shields.io/github/v/release/neelrocketbots/notch-dino?label=download" alt="Latest release"></a>
   <a href="https://github.com/neelrocketbots/notch-dino/actions/workflows/ci.yml"><img src="https://github.com/neelrocketbots/notch-dino/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://buymeacoffee.com/neel.actual"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
 
 <p align="center">
@@ -145,6 +146,10 @@ Requires macOS 26 or later and Swift 6.2. Built on [NotchKit](https://github.com
     scripts/make-icon.sh     # redraw the app icon (scripts/icon/AppIcon.icns)
 
 A release is a tag: `git tag -s v0.2.0 -m v0.2.0 && git push origin v0.2.0`. The Release workflow runs the tests, builds the app at that version, zips it and publishes it with notes from the merged pull requests.
+
+## Support
+
+Notch Dino is free and MIT licensed. If it made your day a little more fun, you can [buy me a coffee](https://buymeacoffee.com/neel.actual).
 
 ## License
 
